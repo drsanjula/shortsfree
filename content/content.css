@@ -1,0 +1,32 @@
+/**
+ * ShortsFree - Content Styles
+ * CSS rules to hide YouTube Shorts elements
+ */
+
+/* Hidden class applied by content script */
+.shortsfree-hidden {
+  display: none !important;
+  visibility: hidden !important;
+  height: 0 !important;
+  overflow: hidden !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* Smooth transition when toggling (optional enhancement) */
+ytd-rich-section-renderer,
+ytd-rich-shelf-renderer,
+ytd-reel-shelf-renderer,
+ytd-guide-entry-renderer,
+ytd-mini-guide-entry-renderer,
+ytd-video-renderer,
+ytd-grid-video-renderer,
+ytd-compact-video-renderer,
+ytd-rich-item-renderer {
+  transition: opacity 0.2s ease-out;
+}
+
+/* Ensure hiding is immediate and complete */
+.shortsfree-hidden * {
+  display: none !important;
+}
